@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git 改动交接说明"
+  short_description: "将代码、配置或文档的 Git 差异整理成可逐项照做的中文修改同步清单"
+  default_prompt: "请用 $git-diff-handoff 比较已确认的版本和目标版本，将核验过的中文修改同步清单保存到项目根目录的 git-diff-doc 文件夹。"
