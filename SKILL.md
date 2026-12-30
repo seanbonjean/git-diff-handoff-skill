@@ -1,6 +1,7 @@
 ---
 name: git-diff-handoff
 description: 将 Git commit、两个版本的净差异、unified diff 或 git --word-diff 整理成中文修改同步清单。用于把代码、配置、Markdown、普通文本、LaTeX 文稿等交给不会用 Git 的人逐处定位、修改和核对。默认保存为项目根目录 git-diff-doc 下的 Markdown 文件。
+license: LicenseRef-MITNC-1.1
 ---
 
 # Git 改动交接说明
